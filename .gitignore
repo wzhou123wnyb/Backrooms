@@ -1,0 +1,16 @@
+﻿# Visual Studio 构建产物
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.idb
+*.lastbuildstate
+*.log
+*.ppm
+# VS 用户设置
+*.vcxproj.user
+.vs/
